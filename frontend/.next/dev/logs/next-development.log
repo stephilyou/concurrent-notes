@@ -1,0 +1,175 @@
+[00:00:01.657] Server  LOG     ✓ Ready in 1225ms
+[00:00:18.326] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:18.485] Server  ERROR   Failed to proxy http://localhost:8000/graphql AggregateError
+[00:00:18.488] Server  ERROR   AggregateError
+[00:00:18.634] Browser ERROR   {}
+[00:00:30.225] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:30.241] Server  ERROR   Failed to proxy http://localhost:8000/graphql AggregateError
+[00:00:30.243] Server  ERROR   AggregateError
+[00:00:30.345] Browser ERROR   {}
+[00:00:31.086] Server  ERROR   ⨯ TypeError: fetch failed
+[00:00:31.267] Browser ERROR   uncaughtError: TypeError: fetch failed
+[00:00:37.504] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:37.520] Server  ERROR   Failed to proxy http://localhost:8000/graphql AggregateError
+[00:00:37.521] Server  ERROR   AggregateError
+[00:00:37.622] Browser ERROR   {}
+[00:00:38.392] Server  ERROR   ⨯ TypeError: fetch failed
+[00:00:38.548] Browser ERROR   uncaughtError: TypeError: fetch failed
+[00:04:05.697] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:05.952] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:05:27.141] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:27.377] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:05:38.063] Browser LOG     NotesList: Disconnected from WebSocket
+[00:05:47.454] Browser LOG     status: idle
+[00:05:47.651] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:05:59.502] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:59.639] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:07:35.933] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:13:59.974] Server  LOG     ✓ Compiled in 887ms
+[00:17:11.095] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:17:13.498] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:13.742] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:18:32.346] Browser LOG     NotesList: Disconnected from WebSocket
+[00:18:36.620] Browser LOG     status: idle
+[00:18:36.849] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:19:16.955] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:19:17.272] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:23:10.717] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:10.857] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[00:43:55.728] Server  LOG     ✓ Compiled in 161ms
+[00:43:56.088] Browser LOG     NotesList: Disconnected from WebSocket
+[00:43:56.089] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[01:09:35.967] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[01:41:18.148] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:41:18.483] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[01:43:20.573] Server  LOG     ✓ Compiled in 145ms
+[01:46:04.674] Browser LOG     NotesList: Disconnected from WebSocket
+[01:46:11.725] Browser LOG     status: idle
+[01:46:11.833] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[01:50:49.552] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/add. Falling back to browser navigation. {}
+[01:51:14.087] Browser LOG     status: idle
+[01:51:23.629] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[01:55:25.319] Browser LOG     NotesList: Disconnected from WebSocket
+[01:55:28.184] Browser LOG     status: idle
+[01:55:28.321] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[01:55:38.306] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:55:38.613] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:01:37.169] Server  LOG     ✓ Compiled in 86ms
+[02:05:09.290] Server  LOG     ✓ Compiled in 49ms
+[02:08:08.093] Browser LOG     NotesList: Disconnected from WebSocket
+[02:08:30.127] Browser LOG     status: idle
+[02:08:30.262] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:19:42.983] Browser LOG     NotesList: Disconnected from WebSocket
+[02:19:47.716] Browser LOG     status: idle
+[02:19:47.848] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:20:50.622] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:20:55.176] Browser LOG     NotesList: Disconnected from WebSocket
+[02:20:59.776] Browser LOG     status: idle
+[02:21:00.219] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:28:38.866] Browser LOG     NotesList: Disconnected from WebSocket
+[02:28:42.887] Browser LOG     status: idle
+[02:28:42.887] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:43:11.629] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:43:30.297] Browser LOG     NotesList: Disconnected from WebSocket
+[02:43:35.396] Browser LOG     status: idle
+[02:43:42.622] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:44:10.316] Browser LOG     NotesList: Disconnected from WebSocket
+[02:44:17.894] Browser LOG     status: idle
+[02:44:24.297] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:44:31.717] Browser LOG     NotesList: Disconnected from WebSocket
+[02:44:34.210] Browser LOG     status: idle
+[02:44:34.328] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:44:40.717] Browser LOG     NotesList: Disconnected from WebSocket
+[02:44:43.117] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:44:48.185] Browser LOG     NotesList: Disconnected from WebSocket
+[02:44:55.183] Browser LOG     status: idle
+[02:44:55.301] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:45:14.857] Browser LOG     NotesList: Disconnected from WebSocket
+[02:45:18.146] Browser LOG     status: idle
+[02:45:24.515] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:47:00.355] Browser LOG     NotesList: Disconnected from WebSocket
+[02:47:03.861] Browser LOG     status: idle
+[02:47:03.861] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:47:44.412] Server  LOG     ✓ Compiled in 33ms
+[02:48:20.816] Server  LOG     ✓ Compiled in 22ms
+[02:48:49.855] Server  LOG     ✓ Compiled in 57ms
+[02:48:49.963] Browser LOG     NotesList: Disconnected from WebSocket
+[02:48:49.963] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:50:01.457] Server  LOG     ✓ Compiled in 45ms
+[02:50:02.927] Server  LOG     ✓ Compiled in 49ms
+[02:50:06.334] Server  LOG     ✓ Compiled in 86ms
+[02:50:18.647] Server  LOG     ✓ Compiled in 29ms
+[02:50:18.735] Browser LOG     NotesList: Disconnected from WebSocket
+[02:50:18.735] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:50:21.002] Server  LOG     ✓ Compiled in 22ms
+[02:50:46.390] Browser LOG     NotesList: Disconnected from WebSocket
+[02:50:53.577] Browser LOG     status: idle
+[02:50:53.720] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:52:46.739] Server  LOG     ✓ Compiled in 69ms
+[02:52:50.209] Server  LOG     ✓ Compiled in 34ms
+[02:52:50.621] Browser LOG     NotesList: Disconnected from WebSocket
+[02:52:50.621] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[02:56:44.349] Browser LOG     NotesList: Disconnected from WebSocket
+[02:56:47.351] Browser LOG     status: idle
+[02:56:47.487] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[03:00:26.054] Browser LOG     NotesList: Disconnected from WebSocket
+[03:00:38.591] Browser LOG     status: idle
+[03:01:08.471] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[03:01:52.304] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:01:52.607] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[03:02:53.765] Browser LOG     NotesList: Disconnected from WebSocket
+[03:02:56.764] Browser LOG     status: idle
+[03:02:56.895] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[03:03:42.954] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[03:04:21.319] Browser LOG     NotesList: Disconnected from WebSocket
+[03:04:24.394] Browser LOG     status: idle
+[03:04:24.763] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[03:10:59.720] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[05:21:30.214] Server  LOG     ✓ Compiled in 167ms
+[05:22:36.565] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[05:22:36.816] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[05:22:40.439] Browser LOG     NotesList: Disconnected from WebSocket
+[05:22:44.614] Browser LOG     status: idle
+[05:22:44.614] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[05:26:48.747] Browser LOG     NotesList: Disconnected from WebSocket
+[05:26:56.267] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[05:26:59.852] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[05:27:00.183] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[05:27:47.174] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[05:27:47.492] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[05:29:02.370] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[05:29:02.500] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[05:29:25.420] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[05:29:25.532] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[05:36:35.284] Server  LOG     ✓ Compiled in 53ms
+[07:10:58.962] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:24:50.182] Browser LOG     NotesList: Disconnected from WebSocket
+[07:24:53.508] Browser LOG     status: idle
+[07:24:53.614] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:28:17.273] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:28:23.788] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[07:28:23.944] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:28:49.732] Browser LOG     NotesList: Disconnected from WebSocket
+[07:28:54.564] Browser LOG     status: idle
+[07:28:54.838] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:29:50.008] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[07:29:50.129] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:30:01.115] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[07:30:01.246] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:30:04.037] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[07:30:04.155] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:30:10.037] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[07:30:10.161] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:30:13.232] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[07:30:13.514] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:37:30.743] Browser LOG     NotesList: Disconnected from WebSocket
+[07:37:35.203] Browser LOG     status: idle
+[07:37:35.383] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:38:20.621] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[07:38:20.747] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:39:13.084] Browser LOG     NotesList: Disconnected from WebSocket
+[07:39:21.931] Browser LOG     status: idle
+[07:39:22.075] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[07:58:05.766] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[09:44:45.966] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
+[21:39:06.003] Browser LOG     NotesList: Connected to WebSocket /topic/note-summaries
